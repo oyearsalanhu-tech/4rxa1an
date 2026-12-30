@@ -115,3 +115,23 @@ export const ThreadsIcon: React.FC<IconProps> = ({ className = 'w-6 h-6', size =
   </svg>
 );
 
+export const MetaVerifiedBadge: React.FC<IconProps> = ({ className = 'w-6 h-6', size = 24 }) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 40 40"
+    fill="none"
+    className={className}
+    aria-label="Meta Verified"
+    role="img"
+  >
+    <circle cx="20" cy="20" r="13.5" fill="#FFFFFF" />
+    <path
+      fillRule="evenodd"
+      clipRule="evenodd"
+      d="M19.998 3.094 14.638 0l-2.972 5.15H5.432v6.354L0 14.64 3.094 20 0 25.359l5.432 3.137v5.905h5.975L14.638 40l5.36-3.094L25.358 40l3.232-5.6h6.002v-5.905L40 25.359 36.906 20 40 14.64l-5.432-3.136V5.55h-6.002L25.358 0l-5.36 3.094Zm-3.232 23.31L9.13 18.8l2.762-2.762 4.874 4.874 11.234-11.234 2.762 2.762-13.996 13.996Z"
+      fill="#0095F6"
+    />
+  </svg>
+);
+

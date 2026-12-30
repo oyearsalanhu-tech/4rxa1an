@@ -1,7 +1,8 @@
 import React from 'react';
-import { CheckCircle2, Share2, Copy, Check, MapPin, Sparkles, Music, Flame } from 'lucide-react';
+import { Share2, Copy, Check, MapPin, Sparkles, Music, Flame } from 'lucide-react';
 import { UserProfile, ThemeMode } from '../types';
 import { DiscordDragonAvatarFrame } from './DiscordDragonAvatarFrame';
+import { MetaVerifiedBadge } from './SocialIcons';
 
 interface HeaderProps {
   profile: UserProfile;
@@ -263,14 +264,14 @@ export const Header: React.FC<HeaderProps> = ({
               src={profile.avatarUrl}
               alt={profile.name}
               referrerPolicy="no-referrer"
-              className="w-full h-full object-cover object-center rounded-full select-none"
+              className="w-full h-full object-cover object-[50%_58%] rounded-full select-none"
             />
           </button>
           <div
-            className="absolute -bottom-1 -right-1 z-20 p-1.5 rounded-xl bg-slate-900 border border-slate-700 text-sky-400 shadow-md pointer-events-none"
-            title="Verified Creator"
+            className="absolute bottom-0 right-0 sm:bottom-0.5 sm:right-0.5 z-20 pointer-events-none drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]"
+            title="Meta Verified"
           >
-            <CheckCircle2 className="w-4 h-4 fill-sky-500 text-slate-900" />
+            <MetaVerifiedBadge className="w-7 h-7 sm:w-8 sm:h-8" size={32} />
           </div>
         </div>
 

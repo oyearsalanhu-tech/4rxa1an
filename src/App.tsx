@@ -18,8 +18,8 @@ export default function App() {
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
-        if (!parsed.avatarUrl || parsed.avatarUrl.includes('red_wings') || parsed.avatarUrl === '/avatar.jpg' || parsed.avatarUrl === '/avatar.png') {
-          parsed.avatarUrl = '/avatar.png?v=virat18_celebration';
+        if (!parsed.avatarUrl || parsed.avatarUrl.includes('red_wings') || parsed.avatarUrl === '/avatar.jpg' || parsed.avatarUrl === '/avatar.png' || parsed.avatarUrl.includes('virat18_celebration')) {
+          parsed.avatarUrl = '/assets/aistudio/Snapchat-1106164928_a73fce53.jpg';
         }
         return parsed;
       } catch {

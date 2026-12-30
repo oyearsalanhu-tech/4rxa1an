@@ -171,15 +171,15 @@ export const EditProfileModal: React.FC<EditProfileModalProps> = ({
                 <div className="flex items-center gap-2.5 mb-2.5 flex-wrap">
                   <button
                     type="button"
-                    onClick={() => setFormData({ ...formData, avatarUrl: '/avatar.png?v=virat18_celebration' })}
+                    onClick={() => setFormData({ ...formData, avatarUrl: '/assets/aistudio/Snapchat-1106164928_a73fce53.jpg' })}
                     className={`flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs font-medium transition-all ${
-                      formData.avatarUrl.includes('virat') || formData.avatarUrl === '/avatar.png' || formData.avatarUrl.includes('celebration')
+                      formData.avatarUrl === '/assets/aistudio/Snapchat-1106164928_a73fce53.jpg'
                         ? 'border-emerald-400 bg-emerald-500/20 text-emerald-300 shadow-sm ring-1 ring-emerald-500/50'
                         : 'border-white/10 bg-white/5 text-neutral-400 hover:text-white'
                     }`}
                   >
-                    <img src="/avatar.png?v=virat18_celebration" alt="Virat Kohli" className="w-5 h-5 rounded-full object-cover" />
-                    <span>Virat Kohli #18 (Active PFP)</span>
+                    <img src="/assets/aistudio/Snapchat-1106164928_a73fce53.jpg" alt="Profile Picture" className="w-5 h-5 rounded-full object-cover object-[50%_58%]" />
+                    <span>Virat Kohli (Active PFP)</span>
                   </button>
                   <button
                     type="button"
